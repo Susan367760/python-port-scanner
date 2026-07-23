@@ -1,4 +1,4 @@
-# 🚀 Multi-threaded Port Scanner & Banner Grabber (Python)
+#Multi-threaded Port Scanner & Banner Grabber (Python)
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Network%20Scanning-red)
