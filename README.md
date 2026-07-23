@@ -10,7 +10,7 @@ A Python-based **multi-threaded port scanner** that demonstrates practical knowl
 
 ---
 
-# 📖 Overview
+#Overview
 
 Port scanning is one of the first steps performed during network reconnaissance. Security professionals use port scanners to discover open ports, identify running services, and evaluate the security posture of systems.
 
@@ -28,7 +28,7 @@ The scanner:
 
 ---
 
-# ✨ Features
+#Features
 
 - ✅ Multi-threaded TCP port scanning
 - ✅ Banner grabbing
@@ -40,7 +40,7 @@ The scanner:
 
 ---
 
-# 📂 Project Structure
+#Project Structure
 
 ```text
 python-port-scanner/
@@ -53,7 +53,7 @@ python-port-scanner/
 
 ---
 
-# 🛠 Requirements
+#Requirements
 
 - Python 3.8+
 
@@ -68,7 +68,7 @@ No installation of additional packages is required.
 
 ---
 
-# ⚙️ Installation
+#Installation
 
 Clone the repository:
 
@@ -84,7 +84,7 @@ cd python-port-scanner
 
 ---
 
-# ▶️ Usage
+#Usage
 
 ### Scan localhost
 
@@ -118,7 +118,7 @@ python port_scanner.py scanme.nmap.org -s 20 -e 100
 
 ---
 
-# 📊 Sample Output
+# Sample Output
 
 ```text
 =======================================================
@@ -148,23 +148,8 @@ Banner : HTTP Service
 =======================================================
 ```
 
----
 
-# 📸 Screenshot
-
-After running the scanner, save a screenshot inside the **screenshots** folder as:
-
-```
-screenshots/port_scanner_output.png
-```
-
-GitHub will automatically display it below.
-
-![Port Scanner Demo](screenshots/port_scanner_output.png)
-
----
-
-# ⚡ How It Works
+#How It Works
 
 ```text
                 Target Host
@@ -198,7 +183,7 @@ GitHub will automatically display it below.
 
 ---
 
-# 🧠 Networking Concepts Demonstrated
+#Networking Concepts Demonstrated
 
 This project demonstrates practical understanding of:
 
@@ -224,7 +209,7 @@ This project demonstrates practical understanding of:
 
 ---
 
-# 🎯 Learning Outcomes
+#  Learning Outcomes
 
 Through this project, I strengthened my understanding of:
 
@@ -238,7 +223,7 @@ Through this project, I strengthened my understanding of:
 
 ---
 
-# 🚀 Future Improvements
+#  Future Improvements
 
 Future versions may include:
 
@@ -257,7 +242,7 @@ Future versions may include:
 
 ---
 
-# 🏆 Skills Demonstrated
+# Skills Demonstrated
 
 - Python Programming
 - Cybersecurity
@@ -271,7 +256,7 @@ Future versions may include:
 
 ---
 
-# 📷 Portfolio Project
+# Portfolio Project
 
 This project forms part of my cybersecurity portfolio, where I build practical tools to strengthen my skills in:
 
@@ -283,7 +268,7 @@ This project forms part of my cybersecurity portfolio, where I build practical t
 
 ---
 
-# 👩‍💻 Author
+# Author
 
 ## Susan Maina
 
@@ -300,7 +285,7 @@ https://www.linkedin.com/in/mainasusan/
 
 ---
 
-# 🤝 Connect With Me
+#Connect With Me
 
 I'm passionate about building solutions in:
 
@@ -317,13 +302,13 @@ Feel free to connect!
 
 ---
 
-# ⭐ If you found this project helpful...
+#If you found this project helpful...
 
 Please consider giving the repository a **Star ⭐** on GitHub. Feedback and suggestions are always welcome!
 
 ---
 
-# 📄 License
+#License
 
 This project is licensed under the **MIT License**.
 
